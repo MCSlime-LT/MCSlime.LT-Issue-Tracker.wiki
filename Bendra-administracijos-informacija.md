@@ -18,3 +18,6 @@ Modifikacijas rasi [modifikacijų](https://github.com/M0diis/MCSlime.LT-Issue-Tr
 - [Sendvid](https://sendvid.com/)
 - [Streamable](https://streamable.com/)
 - [YouTube](https://www.youtube.com/upload)
+
+### Administracijos taisyklės
+
