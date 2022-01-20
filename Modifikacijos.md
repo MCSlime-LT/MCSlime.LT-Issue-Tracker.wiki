@@ -32,3 +32,15 @@
 - [Inertia](https://inertiaclient.com)
 
 > Modifikacijos, kurios neduoda tam tikro pranašumo prieš kitus žaidėjus yra leistinos ir atvirkščiai dėl pranašumą suteikiančių.
+
+### Modifikacijos Administracijai
+
+Rekomenduojamos modifikacijos administracijos nariams, kad palengvinti tam tikras užduotis.  
+Modifikacijų failus rasi [čia](https://github.com/M0diis/MCSlime.LT-Issue-Tracker/tree/main/staff_mods_1.17).
+
+**Keletas aprašymų**
+- [Tweakeroo](https://www.curseforge.com/minecraft/mc-mods/tweakeroo) => Daug įvairių nustatymų.
+- [Watson](https://www.curseforge.com/minecraft/mc-mods/watson) => Naudojant CoreProtect rodo tikslias iškastų blokų vietas.
+- [ModMenu](https://www.curseforge.com/minecraft/mc-mods/modmenu) => Modifikacijų sąrašas, konfigūracijų keitimas žaidime.
+- [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium/) => Pagerina žaidimo spartą.
+- [ScreenshotToClipboard](https://www.curseforge.com/minecraft/mc-mods/screenshot-to-clipboard-fabric) => F2 nuotraukas iškart nukopijuoja.
