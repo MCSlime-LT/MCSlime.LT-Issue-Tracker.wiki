@@ -40,7 +40,7 @@ Modifikacijų failus rasi [čia](https://github.com/M0diis/MCSlime.LT-Issue-Trac
 
 **Keletas aprašymų**
 - [Tweakeroo](https://www.curseforge.com/minecraft/mc-mods/tweakeroo) - Daug įvairių nustatymų.
-- [Watson](https://www.curseforge.com/minecraft/mc-mods/watson) - Naudojant CoreProtect rodo tikslias iškastų blokų vietas.
+- [Watson](https://www.curseforge.com/minecraft/mc-mods/watson) - Naudojant CoreProtect rodo tikslias iškastų blokų vietas (overlay).
 - [ModMenu](https://www.curseforge.com/minecraft/mc-mods/modmenu) - Modifikacijų sąrašas, konfigūracijų keitimas žaidime.
 - [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium/) - Pagerina žaidimo spartą.
 - [ScreenshotToClipboard](https://www.curseforge.com/minecraft/mc-mods/screenshot-to-clipboard-fabric) - F2 nuotraukas iškart nukopijuoja.
