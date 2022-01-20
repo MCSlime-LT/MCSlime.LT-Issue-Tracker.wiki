@@ -21,7 +21,12 @@
 
 ### Papildoma informacija
 
-- Po visų bausmių pasidarai įrodymus. Lengviausia su F2. 
+- Po visų bausmių pasidaryk įrodymus. Lengviausia su F2. 
+- Skelbime žaidėjai gali testuoti, sveikintis, atsisveikinti, klausti klausimų serverio klausimais.
+- AFK nestovėt. Jeigu reikia kažkur išeiti - atsijungti.
+- Konkursams leidimo nereikia, galima daryt klausimynus per skelbimą, /warp spalvos t.t. tik nedalint per daug pinigų.
+- Dažnai ChatMod ir Pagalbas pagauna ant įžeidimų, stenkis kontroliuoti save ir gerbti kitus.
+- Žmogų greitai užtildyti galima paspaudus ant (SKELBIMAS) teksto.
 
 
 
