@@ -6,11 +6,12 @@
 - Armor Status HUD
 - Full-bright
 - Optifine, Sodium, Lithium, Phosphor
-- FPS pagerinančios modifikacijos: https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754
+
+> Visos [FPS pagerinančios modifikacijos](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754)
 
 ### Leidžiami „clients“
-- (Labymod)[https://www.labymod.net] 
-- (Badlion)[https://www.badlion.net]
+- [Labymod](https://www.labymod.net)  
+- [Badlion](https://www.badlion.net)
 - [Lunar](https://www.lunarclient.com)
 - PixelClient
 
@@ -24,10 +25,10 @@
 - Auto-Clicker
 
 ### Draudžiami „clients“
-- MeteorClient https://meteorclient.com/
-- Wurst https://www.wurstclient.net/
-- Aristois https://aristois.net/
-- Sigma https://sigmaclient.info/
-- Inertia https://inertiaclient.com
+- [MeteorClient](https://meteorclient.com/)
+- [Wurst](https://www.wurstclient.net/)
+- [Aristois](https://aristois.net/)
+- [Sigma](https://sigmaclient.info/)
+- [Inertia](https://inertiaclient.com)
 
 > Modifikacijos, kurios neduoda tam tikro pranašumo prieš kitus žaidėjus yra leistinos ir atvirkščiai dėl pranašumą suteikiančių.
