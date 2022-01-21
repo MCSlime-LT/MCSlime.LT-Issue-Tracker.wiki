@@ -14,7 +14,7 @@
 | Prašinėjimai daiktų, pinigų, reputacijos taškų per skelbimą.                   | 15 min. - 1 val. |
 | Kreipimasis į administracijos narius per skelbimą. <sup>[5]</sup>                         | 15 min. - 1 val. |
 
-1. `/tempmute 365d Reklama.`, arba `/reklama <nick>` pasidaryti įrodymus ir iš karto `/valyti`, jeigu `/reklama` komanda ant cooldowno, nusiūst įrodymus tam, kas gali užblokuot.
+1. `/tempmute 365d Reklama.`, arba `/reklama <nick>` pasidaryti įrodymus ir iš karto `/valyti`, jeigu `/reklama` komanda ant cooldowno, nusiųst įrodymus tam, kas gali užblokuot.
 2. Smulkesniems įžeidimams nedėti maksimalaus laiko. 
 3. Paprastiems žaidėjams įžeidimai į /msg nesiskaito, jei prašys užmutinti, tiesiog atrašyk „/ignore nick“.
 4. Pasisveikinti ar atsisveikinti nėra draudžiama.
