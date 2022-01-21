@@ -1,6 +1,6 @@
 ## Pagrindinis Wiki puslapis.
 
-Čia rasi bendrą informaciją apie serverį, komandas ir kt.  
+Čia rasi bendrą informaciją apie serverį, administracijos darbą, komandas, modifikacijas ir kt.  
 Visa navigacija - dešinėje.
 
 ### Informacija apie modifikacijas
