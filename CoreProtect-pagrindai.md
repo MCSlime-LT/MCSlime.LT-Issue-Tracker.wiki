@@ -43,7 +43,7 @@ Panaudojus `/co near` komandą, pamatysite viską, kas įvyko aplink jus **5 blo
 
 ***
 
-`/co lookup (/co l)`
+## `/co lookup (/co l)`
 
 Turbūt pati sudėtingiausia, bet naudingiausia CoreProtect funkcija. Naudoti dažnai netenka, bet prireikus - naudinga.
 
