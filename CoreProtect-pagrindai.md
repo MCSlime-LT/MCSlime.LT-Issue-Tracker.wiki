@@ -126,4 +126,4 @@ https://coreprotect.net/wiki-entities
 
 Dažniausiai atgal Gaunama informacija yra per kelis puslapius, o tam, kad nerašyti visalaik `/co l 2`, `/co l 3` ir eiti per puslapius galima naudoti `/l 1:co 15`. Panaudojus komandą pamatysite 15 eilučių teksto nuo pirmo puslapio, parašius `/co l 2:15`, parodys 15 eilučių nuo antro puslapio.
 
-**Kartu su CoreProtect rekomenduojama naudoti [Watson]**(https://www.curseforge.com/minecraft/mc-mods/watson)
+**Kartu su CoreProtect rekomenduojama naudoti** [Watson](https://www.curseforge.com/minecraft/mc-mods/watson)
