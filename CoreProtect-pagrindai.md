@@ -1,8 +1,4 @@
-# CoreProtect pagrindai
-***
-
-
-## Pagrindinės komandos:
+### Pagrindinės komandos
 
 `/co inspect (/co i)`
 
@@ -43,7 +39,7 @@ Panaudojus `/co near` komandą, pamatysite viską, kas įvyko aplink jus **5 blo
 
 ***
 
-## `/co lookup (/co l)`
+### `/co lookup (/co l)`
 
 Turbūt pati sudėtingiausia, bet naudingiausia CoreProtect funkcija. Naudoti dažnai netenka, bet prireikus - naudinga.
 
@@ -58,7 +54,7 @@ Naudojant `/co lookup` komandą yra labai daug pasirinkimų, bet kiti, mums (Pag
 `/co l Justas27 action:+block time:1h` - parodys kokius blokus žaidėjas paėmė per paskutinę valandą, o pakeitus komandą į -block, rodys kokius blokus žaidėjas išmetė per paskutinę valandą.
 
 
-## Pagrindiniai `/co l` parametrai ir jų aprašymai:
+### Pagrindiniai `/co l` parametrai ir jų aprašymai
 
 **_user:<nick> (u:<nick>)_**
 
@@ -113,13 +109,13 @@ Galite pasirinkti laiką savaitėmis, dienomis, valandomis, minutėmis ir sekund
 
 ***
 
-## Blokų ir objektų sąrašai:
+### Blokų ir objektų sąrašai
 
 https://coreprotect.net/wiki-blocks
 
 https://coreprotect.net/wiki-entities
 
-## Papildoma informacija:
+### Papildoma informacija
 `/co l <page>`
 
 `/co l <page>:<lines>`
