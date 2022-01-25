@@ -20,7 +20,9 @@
 
 `/alts`, `/dupeip` - parodys žaidėjo paskyras, jų būseną.
 
-`/history`, `/mutehistory`, `/banhistory` - parodys žaidėjo užblokavimų, įspėjimų ir išmetimų istoriją, atitinkamai pagal komandą.
+`/history` - parodys žaidėjo užblokavimų, įspėjimų ir išmetimų istoriją, atitinkamai pagal komandą.
+
+`/checkmute`, `/checkban` - patikrinti ar žaidėjas užtildytas ar užblokuotas atitinkamai pagal komandą.
 
 `/ranged` - viso serverio žinučių matymo įjungimas/išjungimas.
 
