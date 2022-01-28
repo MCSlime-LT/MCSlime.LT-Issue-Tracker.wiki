@@ -1,4 +1,4 @@
-###  Pagrindinės komandos:
+###  Pagrindinės komandos
 
 `/afk` - nestovėti ilgiau kaip 20 min.
 
