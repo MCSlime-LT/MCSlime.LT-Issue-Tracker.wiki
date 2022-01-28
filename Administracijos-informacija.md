@@ -7,6 +7,30 @@ Patikros metu, esant reikalui, leidžiama tikrinti žaidimo failus ir pačio ža
 
 **Apie rastus „bug`us“, klaidas ir kt. būtina pranešti administratoriams issue trackeryje.**
 
+### Bendros administracijos komandos
+
+`/dcmsg <žinutė>`
+
+`/eventlog <prizas> <vieta>`
+
+`/miners <Y-aukštis>`
+
+`/playersin <pasaulio-pavadinimas>`
+
+`/reports` - praneštų žaidėjų sąrašas.
+
+`/tickets` - bilietų sąrašas.
+
+`/tp`, `/tpo` - teleportacija pas žaidėją.
+
+`/time` - laiko keitimas.
+
+`/spawn <nick>` - žaidėjo teleportaciją į /spawn.
+
+`/god` - nemirtingumas.
+
+`/oa alerts on/off` - iškastų iškasenų pranešimų įjungimas/išjungimas.
+
 ### Pagrindinės administracijos taisyklės
 - Vardas discord serveryje turi atitikti vardą serveryje.
 - Administracija neturi kalbėti apie kitus serverius tiek discord, tiek serverio aplinkoje.
