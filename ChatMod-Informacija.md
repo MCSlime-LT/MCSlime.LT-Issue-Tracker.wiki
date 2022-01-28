@@ -8,6 +8,10 @@
 
 `/warn <vardas> <priežastis>`<sup>[2]</sup> - įspėti žaidėją dėl blogo elgesio.
 
+`/ipmute <vardas> <laikas> <priežastis>` - užildyti visas žaidėjo paskyras.
+
+`/reklama <nick>` - užblokuoti žaidėja IP adresu su priežastim „Reklamavimas“. Komanda turi cooldown. Daugiau informacijos apie naudojimą - nusižengimų ir bausmių skiltyje.
+
 1. Įspėjimų tipai
     - Skelbimas: surinkęs 3 skelbimo įspėjimus žaidėjas praras galimybę naudotis komanda savaitei laiko.
     - HelpOP: surinkęs 3 helpop įspėjimus žaidėjas praras galimybę naudotis komanda savaitei laiko.
