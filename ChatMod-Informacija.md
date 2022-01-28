@@ -1,3 +1,18 @@
+### Pagrindinės komandos
+
+`/mute <vardas> <laikas> <priežastis>` - užildyti žaidėją. 
+
+`/kick <vardas> <priežastis>` - išmesti žaidėja iš serverio.
+
+`/isp <vardas> <tipas>`<sup>[1]</sup> - įspėti žaidėją dėl netinkamo komandos naudojimo.
+
+`/warn <vardas> <priežastis>`<sup>[2]</sup> - įspėti žaidėją dėl blogo elgesio.
+
+1. Įspėjimų tipai
+    - Skelbimas: surinkęs 3 skelbimo įspėjimus žaidėjas praras galimybę naudotis komanda savaitei laiko.
+    - HelpOP: surinkęs 3 helpop įspėjimus žaidėjas praras galimybę naudotis komanda savaitei laiko.
+2. Surinkęs 3 įspėjimus žaidėjas bus išmestas iš serverio, kad būtų įspėtas. Surinkęs 4 - bus užblokuotas 12 valandų. Įspėjimas galioja 7 d.
+
 ### Nusižengimai ir atitinkamos bausmės
 
 | Nusižengimas | Bausmė |
