@@ -27,10 +27,14 @@ ChatMod mato žaidėjų /helpop, todėl taip pat gali atsakinėt į žaidėjų u
 
 Užtildyti žaidėjus galima paspaudus ant SKELBIMAS arba G kairėje pusėje.
 
+> Daugiau informacijos galima rasti [ChatMod informacijos](https://github.com/M0diis/MCSlime.LT-Issue-Tracker/wiki/ChatMod-Informacija) skiltyje.
+
 ### Pagalbos Informacija
 
 Pagalba atsako už serverio žaidėjus, jų veiklą bei padeda įvairiomis situacijomis ir atsakinėja į užduotus, su žaidimu/serveriu susijusius klausimus.  
 Pagalba, kaip ir ChatMod, esant reikalui prižiūri chat'ą ir užtildo žaidėjus, kurie nesilaiko /skelbimas taisyklių. 
+
+> Daugiau informacijos galima rasti [Pagalbos rolės informacijos](https://github.com/M0diis/MCSlime.LT-Issue-Tracker/wiki/Pagalbos-rol%C4%97s-informacija) skiltyje.
 
 ### Kita Informacija
 
