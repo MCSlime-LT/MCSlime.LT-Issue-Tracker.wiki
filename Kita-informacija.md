@@ -3,113 +3,121 @@
 Šioje skiltyje aprašytas automatinių taisyklių kūrimas. Apačioje pateikti keli pavyzdžiai kaip juos kurti.
 Juos kurti galima naudojant paprastą tekstą arba reguliarias išraiškas (RegEx).  
 
-> Reguliariom išraiškom rašyti galit naudoti įrankį https://regexr.com/.
+> Reguliariom išraiškom mokintis rašyti galit naudoti įrankį https://regexr.com/.
+> Pamoka apie reguliarias išraiškas: https://xn--n-soa.lt/wiki/Regexp
 
 **Operatoriai**:  
    
-A valid regular expression string to match the message.
+Galiojanti reguliarios išraiškos eilutė, atitinkanti pranešimą.
 * `match <regex>`
   
-Assign an id/name to the rule. Used in messages and handlers. Not mandatory.
+Priskirti ID arba pavadinimą taisyklei. (Nebūtina)
 * `id <number/string>`
   
-Only execute the rule if the player has specified permission.
+Vykdyti toliau tik jeigu žaidėjas turi atitinkamą permission.
 * `require perm <permission> [message]`
 An optional parameter [message] is the no permission message.
+Kitas nebūtinas parametras ([message]) yra custom „neturi tam leidimo“ žinutė.
   
-If the message matches given regex string it will be ignored. Specify multiple with |
+Ignoruoti tam tikrą tekstą ar reguliarią išraišką. Galima atskirti kelis su `|`
 * `ignore string <string/regex|anotherString..>`
   
 If the rule triggers on specified event it will be ignored.
 * `ignore event <chat/commands/signs/book|item>`
   
-A permission to bypass the rule.
+Permissionas, kurį ignoruot. 
 * `ignore perm <permission>`
+(Pvz. `group.gold` - taisyklė neveiks Gold grupės žaidėjams)
   
-Gamemodes to be ignored. Separate by | to add multiple gamemodes.
+Žaidimo režimai, kuriuos ignoruoti. Galima atskirti kelis su `|`
 * `ignore gamemode <survival/creative/adventure/spectator/0/1/2/3>`
-  
-Rule will ignore the names of the players online. Can degrade performance when having over 100 players.
-* `ignore usernames`
   
 If chat ignorer is enabled and a rule catches the message, players who ignore the set won't see the message.
 * `ignore chatdisplay <setName>`  
   
-Worlds the rule will be ineffective on. Separate by | to add multiple worlds.
+Ignoruoti žaidėją jei jis yra nurodytam pasaulyje. Galima atskirti kelis su `|`
 * `ignore world <world|anotherWorld>`
 
-A valid regular expression used to strip specified characters before the message is checked.
+Prieš tikrinant išvalyti iš žinutės nurodytą tekstą ar reguliarią išraišką.
 * `before strip <regex>`
 
-A regular expression used to replace characters with other characters before the message is checked.
+Prieš tikrinant pakeisti iš žinutės nurodytą tekstą ar reguliarią išraišką į ką nors kitą.
 * `before replace <regex> with <message>`
 
-A string that replaces only the part of the checked message that matches the match.
+Tekstas, į kurį bus pakeistas **aptiktas** tekstas.
 * `then replace <replacement|replacement2>`
-Chosen randomly from the messages divided by `|`
+Galima atskirti kelis su `|`, iš jų bus renkama atsitiktinai.
 
-A message that replaces the entire checked message.
+Tekstas, į kurį bus pakeistas **visas** tekstas.
 * `then rewrite <message|message2>`
-Chosen randomly from the messages divided by `|`
+Galima atskirti kelis su `|`, iš jų bus renkama atsitiktinai.
 
 (A message used to replace the whole checked message in the specified world only. 
 * `then rewritein <world> <message>`
 You can use this together with 'rewrite' as a fallback on other worlds. It is possible to add multiple operators in one rule for multiple worlds.
 
-Cancel the player's message from appearing in the chat.
+Atšaukti žaidėjo išsiųsta žinutę.
 * `then deny` 
 
-Commands to execute as the player. Use {player} to get player name. Divide multiple commands by `|`
+Komandas, kurias išsiųsti, kaip žaidėjas. Galima atskirti kelis su `|`
 * `then command <command|command2|command3>`
+Žaidėjo vardo placeholder: `{player}`
 
-Commands to execute as the console. Use {player} to get player name. Divide multiple commands by `|`
+Komandas, kurias išsiųsti, kaip konsolė. Galima atskirti kelis su `|`
 * `then console <command|command2|command3>`
+Žaidėjo vardo placeholder: `{player}`
 
-Commands sent to be executed on BungeeCord. Divide multiple commands by |
+Komandos, kurios bus siunčiamos per visus serverius. Galima atskirti kelis su `|`
 * `then bungeeconsole <command|command2|command3>`
 
-A message that is displayed to the player. TIP: Use | to split message into multiple lines (when \n is not working for you)
+Žinutė, kuri bus išsiųsta žaidėjui.
 * `then warn <message>`
+Galima atskirti tekstą į kelias eilutes su `|` arba `\n`.
 
-If set, the player will be kicked with optional message.
+Išmesti žaidėją. Priežastis nebūtina.
 * `then kick [optionalReason]`
 
-Send a message to all players with specified permission.
+Pranešti žinutę visiems žaidėjams, kurie turi nurodytą permission. (Pvz. administracijai)
 * `then notify <permission> <message>` 
 
-Take specified amount of money from the player.
+Atiimti iš žaidėjo nurodytą kiekį pinigų.
 * `then fine <amount>`
 
-If points system is enabled (in settings.yml), give the player specified amount of points.
-* then points <set> <amount> 
-If you have global warning set, you do not need to specify the <set> if you want to give points to it  
-
-Plays a sound to the player. Example: 'then sound ENTITY_ARROW_HIT_PLAYER, 1.0, 0.1'
+Sugroja nurodyta garsą žaidėjui.
 * `then sound <bukkitSoundName>, <volume>, <pitch>`
+Pvz. `then sound ENTITY_ARROW_HIT_PLAYER, 1.0, 0.1`
 
-Displays title to the player. Use \n to separate title from subtitle. You do not need to specify subtitle.
+Parodyti „title“ žaidėjui. (Tekstą centre)
 * `then title <title\nsubtitle>`
 
-Displays action bar to the player.
+Parodyti „actionbar“ žinutę žaidėjui. (Tekstą prie hotbar)
 * `then actionbar <message>`
 
-Displays boss bar to the player. The plugin navigates you if you do know know what colors or styles are supported.
+Parodyti „bossbar“ žaidėjui. (Tekstą, kur rodomos boso gyvybės)
 * `then bossbar <color> <style> <secondsToShow> <message>`
 
-Caught message will be printed in console and saved in rules_log.txt
+Išsaugoti žinutę `rules_log.txt` išraše.
 * `then log`
 
-Launch actions specified in handlers.yml
+Iškviesti tam tikro handerlio veiksmus.
 * handle as <handler_name> 
-Current handlers: advertisement, swear, illegal
+Esami „handlers“: advertisement, swear, illegal
 
-The plugin supports regex capturing groups and it is possible to refer to them in other operators with $<number>. 
-If the $1 is notdisplaying relevant information, try using $0 instead.
-- You must add to the group the first part of the regular expression as well!
+Papildinys palaiko reguliariųjų išraiškų fiksavimo grupes ir į jas galima kreiptis kituose operatoriuose su $<numeris>.  
+Jei $1 nerodo svarbios informacijos, pabandykite naudoti $0.  
+Taip pat turite pridėti prie grupės pirmąją reguliariosios išraiškos dalį.
+
+**Pavyzdys**:
+```
+match ^/(pay) (.*) (\d)+(k|K)
+then deny
+then command $1 $2 $3000
+```
 
 Variables:
-* {message} (The caught message.)
-* {permission} (NOTICE: Only in "require permission" operator)
+* {message} - Aptikta žinutė.
+* {permission} - Permissionas. (Tik kai yra `require permission` operatorius)
+* {player} - Žaidėjo vardas. (Tik kai yra `then command` arba `then console` operatorius)
 
 #### Pavyzdžiai: 
 ```
@@ -119,11 +127,20 @@ then rewrite You have been moved to $1. Do /spawn to get back.
 match \b(.*)+(cheatas|hackeris|cheatina|cheateris|hackas).*
 then warn &0&l&o[&4&l-!-&0&l] &fPamatei žaidėją naudojantį neleistinas modifikacijas? Pranešk su komanda /report <žaidėjo_vardas>
 
-match ^/(pay) (.*) (\d)+(k|K)
-then deny
-then command $1 $2 $3000
-
+# Pakeisti /pay <vardas> <skaičius>m į /pay <vardas> <skaičius>000000
 match ^/(pay) (.*) (\d)+(m|M)
 then deny
 then command $1 $2 $3000000
+# $1 - /pay komanda (^ - reiškia žinutės pradžia)
+# $2 - žaidėjo vardas ((.*) - reiškia bet kokio teksto grupė) 
+# $3 - skaičius ((\d) - reiškia skaičius)
+# $4 - m didžioji arba mažoji. ((m|M))
+
+# Blokuoja 'LMG' tekstą ir bet kokius simbolius tarp raidžių.
+match \b(L+(\W|\d|_)*M+(\W|\d|_)*G+(\W|\d|_)*(\.| )+(\W|\d|_)*)
+handle as advertisement
+
+# Blokuoja 'fly true'
+match set fly true
+then deny
 ```
