@@ -185,3 +185,14 @@ advertisement:
   Block_Message: true
   Write_To_File: logs/advertisements.log
 ```
+
+Šis „handleris“ panašiai atitinka taisyklę:
+
+```
+match <tekstas, kuris skaitytųsi kaip reklama>
+ignore perm chatcontrol.bypass.ad
+ignore string ^/(reg|login|l) # Ir kitos komandos...
+then warn &0&l[&c&l-&4&l!&c&l-&0&l] &4Jūsų žinutė buvo pranešta administratoriams, prašome nereklamuoti arba būsite užblokuotas
+then notify chatcontrol.notify.ad <žinutė administracijai>
+then deny
+```
