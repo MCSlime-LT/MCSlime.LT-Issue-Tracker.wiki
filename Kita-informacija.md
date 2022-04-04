@@ -144,7 +144,11 @@ handle as advertisement
 match set fly true
 then deny
 
-# Aptinka tinklapius
+match ^/(helpop) (tp|pagalbos|padekit|ateikit)
+then warn &2» &aNaudojant komandą &2/helpop &aprašome iškart paaiškinti savo bėda ir detales!
+then deny
+
+# Aptinka tinklapius ir pan.
 match [a-zA-Z0-9\-\.]+\s?(\.|dot|\(dot\)|-|;|:|,)\s?(com|gg|org|cz|co|uk|sk|biz|mobi|xxx|eu|me|io)\b
 match [a-zA-Z0-9\-\.]+\s?(\.|dot|\(dot\)|-|;|:|,)\s?(c(| +)o(| +)m|o(| +)r(| +)g|c(| +)z|c(| +)o|u(| +)k|s(| +)k|b(| +)i(| +)z|m(| +)o(| +)b(| +)i|x(| +)x(| +)x|e(| +)u|m(| +)e|i(| +)o)\b
 ignore string minecraft:|youtube.com|imgur.com|mcslime.com|imgur.com|mc.mcslime.lt|prntscr.com|streamable.com|challonge.com|gmail.com|gmail|hotmail|hotmail.lt|(@)+.*(\.com|\.lt|\.net)
