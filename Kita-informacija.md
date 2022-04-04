@@ -143,6 +143,15 @@ handle as advertisement
 # Blokuoja 'fly true'
 match set fly true
 then deny
+
+# Aptinka tinklapius
+match [a-zA-Z0-9\-\.]+\s?(\.|dot|\(dot\)|-|;|:|,)\s?(com|gg|org|cz|co|uk|sk|biz|mobi|xxx|eu|me|io)\b
+match [a-zA-Z0-9\-\.]+\s?(\.|dot|\(dot\)|-|;|:|,)\s?(c(| +)o(| +)m|o(| +)r(| +)g|c(| +)z|c(| +)o|u(| +)k|s(| +)k|b(| +)i(| +)z|m(| +)o(| +)b(| +)i|x(| +)x(| +)x|e(| +)u|m(| +)e|i(| +)o)\b
+ignore string minecraft:|youtube.com|imgur.com|mcslime.com|imgur.com|mc.mcslime.lt|prntscr.com|streamable.com|challonge.com|gmail.com|gmail|hotmail|hotmail.lt|(@)+.*(\.com|\.lt|\.net)
+id 2
+before replace dot|\[|\]|\{|\}|\(|\) with .
+before strip [\(\[\]\)]
+handle as advertisement
 ```
 
 #### Kas yra „handler“
