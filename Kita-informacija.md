@@ -3,6 +3,8 @@
 Šioje skiltyje aprašytas automatinių taisyklių kūrimas. Apačioje pateikti keli pavyzdžiai kaip juos kurti.  
 Juos kurti galima naudojant paprastą tekstą arba reguliarias išraiškas (RegEx).  
 
+Naudojant automatines taisykles galima pakeisti esančias sistemos žinutes ir išsiųsti žaidėjui kitokią ar uždrausti rašyti tam tikrą tekstą.
+
 > Reguliariom išraiškom mokintis rašyti galit naudoti įrankį https://regexr.com/.  
 > Pamoka apie reguliarias išraiškas: https://xn--n-soa.lt/wiki/Regexp
 
