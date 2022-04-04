@@ -1,9 +1,9 @@
 ### Automatinės taisyklės
 
-Šioje skiltyje aprašytas automatinių taisyklių kūrimas. Apačioje pateikti keli pavyzdžiai kaip juos kurti.
+Šioje skiltyje aprašytas automatinių taisyklių kūrimas. Apačioje pateikti keli pavyzdžiai kaip juos kurti.  
 Juos kurti galima naudojant paprastą tekstą arba reguliarias išraiškas (RegEx).  
 
-> Reguliariom išraiškom mokintis rašyti galit naudoti įrankį https://regexr.com/.
+> Reguliariom išraiškom mokintis rašyti galit naudoti įrankį https://regexr.com/.  
 > Pamoka apie reguliarias išraiškas: https://xn--n-soa.lt/wiki/Regexp
 
 **Operatoriai**:  
