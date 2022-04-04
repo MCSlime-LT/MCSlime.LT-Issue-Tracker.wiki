@@ -144,3 +144,29 @@ handle as advertisement
 match set fly true
 then deny
 ```
+
+#### Kas yra „handler“
+
+Šiuo metu turime tris „handlerius“: advertisement, swear, illegal  
+„advertisement“ „handleris“ atrodo štai taip:
+
+```yaml
+advertisement:
+  Bypass_With_Permission: "chatcontrol.bypass.ad"
+  Ignore_Commands: 
+    - // # WorldEdit
+    - /brush
+    - /auction
+    - /auc
+    - /register
+    - /reg
+    - /login
+    - /l
+    - /skin
+    - /res
+
+  Player_Warn_Message: "&0&l[&c&l-&4&l!&c&l-&0&l] &4Jūsų žinutė buvo pranešta administratoriams, prašome nereklamuoti arba būsite užblokuotas!"
+  Staff_Alert: "chatcontrol.notify.ad Ad_Info"
+  Block_Message: true
+  Write_To_File: logs/advertisements.log
+```
