@@ -1,6 +1,11 @@
-Šiame puslapyje yra aprašytas failų vertimo procesas.
-
 ### Vertimas
+
+Visko versti nebūtina, svarbiausia išversti dažniausiai naudojamų komandų atsakymus ir pan., t.y. tą, ką žaidėjai dažniausiai mato.  
+Administracinių komandų atsakymų versti nebūtina.
+
+---
+
+### Procesas
 
 Visų pirma reikia atsidaryti norimą versti failą, pvz. [factions/lang.yml](https://github.com/M0diis/MCSlime.LT-Issue-Tracker/blob/main/translations/factions/lang.yml) (frakcijų vertimo failas).  
 
