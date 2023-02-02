@@ -77,4 +77,7 @@ Visas bausmes galit rasti [forume](https://mcslime.lt/topic/5-pagrindinės-serve
 
 Kilus klausimams kreiptis į **Vyr. Pagalbą** arba kitus administracijos narius.
 
+### Patikra
 
+Patikras žaidėjams daryti tik esant įtarimui ir nepraėjus daugiau nei 12 val.
+Patikros metu, esant reikalui, leidžiama tikrinti žaidimo failus ir pačio žaidimo vaizdą.
