@@ -43,13 +43,13 @@ Jeigu naudojate** Forge Mod Loader**, rekomenduojame naudoti:
 * Radon (https://www.curseforge.com/minecraft/mc-mods/radon)
 
 Jeigu naudojate **Fabric Mod Loader**, rekomenduojame: 
-* Sodium (https://modrinth.com/mod/sodium/versions)
-* Lithium (https://modrinth.com/mod/lithium/versions)
-* Phosphor (https://modrinth.com/mod/phosphor/versions) arba Starlight (https://modrinth.com/mod/starlight)
-* LazyDFU (https://modrinth.com/mod/lazydfu)
-* EntityCulling (https://modrinth.com/mod/entityculling)
-* CullLeaves (https://modrinth.com/mod/cull-leaves)
-* FerriteCore (https://modrinth.com/mod/ferrite-core)
+* [Sodium](https://modrinth.com/mod/sodium/versions)
+* [Lithium](https://modrinth.com/mod/lithium/versions)
+* [Phosphor](https://modrinth.com/mod/phosphor/versions) arba [Starlight](https://modrinth.com/mod/starlight)
+* [LazyDFU](https://modrinth.com/mod/lazydfu)
+* [EntityCulling](https://modrinth.com/mod/entityculling)
+* [CullLeaves](https://modrinth.com/mod/cull-leaves)
+* [FerriteCore](https://modrinth.com/mod/ferrite-core)
 (Nepamirškite parsisiųsti tinkamą, Fabric versiją)
 
 **Fabric Mod Loader** galite parsisiųsti čia:
