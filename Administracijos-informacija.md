@@ -11,6 +11,8 @@ Patikros metu, esant reikalui, leidžiama tikrinti žaidimo failus ir pačio ža
 
 `/ac` arba `/ac <žinutė>` - administracijos pokalbiai.
 
+`/msgtoggle`, `/nopm` - asmeninių žinučių įjungimas ir išjungimas.
+
 `/dcmsg <žinutė>`
 
 `/eventlog <prizas> <vieta>`
@@ -26,6 +28,8 @@ Patikros metu, esant reikalui, leidžiama tikrinti žaidimo failus ir pačio ža
 `/tp`, `/tpo` - teleportacija pas žaidėją.
 
 `/time` - laiko keitimas.
+
+`/checkmute`, `/checkban` - patikrinti ar žaidėjas užtildytas ar užblokuotas atitinkamai pagal komandą.
 
 `/spawn <nick>` - žaidėjo teleportaciją į /spawn.
 
