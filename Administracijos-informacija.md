@@ -9,6 +9,8 @@ Patikros metu, esant reikalui, leidžiama tikrinti žaidimo failus ir pačio ža
 
 ### Bendros administracijos komandos
 
+`/ac` arba `/ac <žinutė>` - administracijos pokalbiai.
+
 `/dcmsg <žinutė>`
 
 `/eventlog <prizas> <vieta>`
@@ -30,6 +32,8 @@ Patikros metu, esant reikalui, leidžiama tikrinti žaidimo failus ir pačio ža
 `/god` - nemirtingumas.
 
 `/oa alerts on/off` - iškastų iškasenų pranešimų įjungimas/išjungimas.
+
+`/nobc` - informacinių žinučių įjungimas/išjungimas.
 
 ### Pagrindinės administracijos taisyklės
 - Vardas discord serveryje turi atitikti vardą serveryje.
