@@ -39,8 +39,8 @@ Rekomenduojamos modifikacijos administracijos nariams, kad palengvinti tam tikra
 Modifikacijų failus rasi [čia](https://github.com/M0diis/MCSlime.LT-Issue-Tracker/tree/main/staff_mods_1.17).
 
 Jeigu naudojate **Forge Mod Loader**, rekomenduojame naudoti:
-* [Optifine] (https://www.optifine.net/downloads)
-* [Radon] (https://www.curseforge.com/minecraft/mc-mods/radon)
+* [Optifine](https://www.optifine.net/downloads)
+* [Radon](https://www.curseforge.com/minecraft/mc-mods/radon)
 
 Jeigu naudojate **Fabric Mod Loader**, rekomenduojame: 
 * [Sodium](https://modrinth.com/mod/sodium/versions)
