@@ -60,10 +60,8 @@ Daugelis šių modifikacijų reikalauja kartu įsidiegti ir **Fabric API** modif
 * https://modrinth.com/mod/fabric-api
 
 Taip pat rekomenduojame persiskaityti gidus, kurie aprašo visas aukščiau minėtas ir neminėtas modifikacijas:
-* Performance guide
-(https://gist.github.com/HexedHero/aab340a84db51913cb1106c2d85f4e4f)
-* OptiFine Alternatives
-(https://lambdaurora.dev/optifine_alternatives)
+* [Performance guide](https://gist.github.com/HexedHero/aab340a84db51913cb1106c2d85f4e4f)
+* [OptiFine Alternatives](https://lambdaurora.dev/optifine_alternatives)
 
 **Keletas aprašymų**
 - [Tweakeroo](https://www.curseforge.com/minecraft/mc-mods/tweakeroo) - Daug įvairių nustatymų.
