@@ -5,6 +5,16 @@ Atsiradus reikalui būti neaktyviam kelias dienas būtina užpildyti anketą nea
 Patikras žaidėjams daryti tik esant įtarimui ir nepraėjus daugiau nei 12 val.
 Patikros metu, esant reikalui, leidžiama tikrinti žaidimo failus ir pačio žaidimo vaizdą.
 
+Taisyklės, kurių derėtų laikytis:
+1. Vardas discord serveryje turi atitikti vardą serveryje.
+2. Administracija neturi kalbėti apie kitus serverius tiek discord, tiek serverio aplinkoje.
+3. Privaloma stengtis rašyti taisyklingai ir aiškiai, stengtis nevartoti necenzūrinių žodžių.
+4. Žaidėjams stengtis atsakinėti po vieną, jeigu nėra reikalo padėti kitiems administracijos nariams.
+5. Administracija neturi dalinti daiktų, paslaugų ir kt. Daugiau informacijos - /admininfo.
+6. Administracijai neleidžiama naudoti žaidimą palengvinančių modifikacijų, „client`ų“, tokių kaip „Huzuni“, „Nivia“ ir t.t.
+7. Administracija tarpusavyje ir su žaidėjais privalo bendrauti pagarbiai.
+8. Draudžiama viešinti pokalbius tarp administracijos.
+
 **Apie rastus „bug`us“, klaidas ir kt. būtina pranešti administratoriams issue trackeryje.**
 
 ### Bendros administracijos komandos
