@@ -29,6 +29,6 @@ Visas bausmes ir bausmių priežastis galima rasti [forume]( https://mcslime.lt/
 - Konkursams leidimo nereikia, galima daryt klausimynus per skelbimą, /warp spalvos t.t. tik nedalint per daug pinigų.
 - Dažnai ChatMod ir Pagalbas pagauna ant įžeidimų, stenkis kontroliuoti save ir gerbti kitus.
 - Žmogų greitai užtildyti galima paspaudus ant (SKELBIMAS) teksto.
-
+- Patikras daro tik Pagalbos.
 
 
