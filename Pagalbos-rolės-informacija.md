@@ -44,7 +44,8 @@
 
 ### „Cheat“ patikros
 
-`/chp {nick} -f` - parašys patikros žinutę ir užšaldys žaidėją (-f naudojamas užšaldyti žaidėją, kad jis nepabėgtų) (`/chp Justas27 -f`)
+`/chp {nick} -f` - parašys patikros žinutę ir užšaldys žaidėją (-f naudojamas užšaldyti žaidėją, kad jis nepabėgtų) (`/chp M0dii -f`)
+Komanda taip pat nusiunčia žaidėjui jūsų discord tag ir, jeigu žaidėjas turi susietą paskyra, jums atsiunčia žaidėjo discord.
 
 `/freeze` - užšaldyti/atšaldyti žaidėją.
 
@@ -52,7 +53,7 @@
 
 > **Atsijungimas per patikrą** - užblokavimas visam laikui.  
 > **Patikros atsisakymas** - užblokavimas visam laikui. t.y. įrodymų nesiuntimas, nepridėjimas prie discord per duotą laiką (5 minutės), ignoravimas.  
-> **Prisipažinimas patikros metu** - 14d.  sumažinama bausmė, kai prisipažįsta, kad padarė nusižengimą.  
+> **Prisipažinimas patikros metu** - sumažinama bausmė, kai prisipažįsta, kad padarė nusižengimą.  
 
 ***
 
