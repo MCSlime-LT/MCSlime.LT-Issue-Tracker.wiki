@@ -6,6 +6,10 @@ Atsiradus reikalui būti neaktyviam kelias dienas būtina užpildyti anketą nea
 
 ### Bendros administracijos komandos
 
+`/seen <žaidėjas>` - peržiūrėti, kada žaidėjas buvo prisijungęs.
+
+`/fly` - skraidymas.
+
 `/ac` arba `/ac <žinutė>` - administracijos pokalbiai.
 
 `/msgtoggle`, `/nopm` - asmeninių žinučių įjungimas ir išjungimas.
