@@ -3,7 +3,7 @@
 Šiame puslapyje rasi aprašytą informaciją, kurią turėtum žinoti prisijungęs prie komandos.  
 Yra gan nemažai informacijos, kurią reikės įsisavinti ir suprasti, tačiau nieko sunkaus nėra ir visada galima ją atsidaryti dark kart ir persižiūrėti visą reikiamą informaciją.
 
-Forumo, discord ir žaidimo slapyvardis turėtų būti vienodas. Jeigu forume naudoji kitokį - susisiek su administratoriumi ir jis bus pakeistas.
+Forumo, discord ir žaidimo slapyvardis turėtų būti vienodas. Jeigu forume naudoji kitokį - susisiek su administratoriumi ir jis bus pakeistas.  
 Toliau turėtum pasikeisti (jei nesutampa) savo Discord paskyros slapyvardį į tokį, kurį naudoji žaidime.
 Atlikęs pakeitimą, susiek savo discord paskyrą su žaidimo paskyra.
 
