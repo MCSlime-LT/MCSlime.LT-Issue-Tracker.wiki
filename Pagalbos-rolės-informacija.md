@@ -26,6 +26,10 @@
 
 `/phase` - spectator rėžimas 5 sekundėms. 
 
+`/spawn <žaidėjas>` - nuteleportuoti žaidėją į pasaulio pradžią.
+
+`/report list` - peržiūrėti pranešimų sąrašą.
+
 [CoreProtect](https://github.com/M0diis/MCSlime.LT-Issue-Tracker/wiki/CoreProtect-pagrindai) informacija.
 
 ***
